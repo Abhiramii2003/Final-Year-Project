@@ -1,4 +1,4 @@
-SkinProScan - A Web-Based AI Solution for Preliminary Detection and Awareness 
+DermaSense AI - A Web-Based AI Solution for Preliminary Detection and Awareness 
 of Bacterial & Fungal Skin Diseases
  
  GitHub link of the project - 
